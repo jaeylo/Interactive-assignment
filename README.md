@@ -1,5 +1,9 @@
 # 빛을 찾아, 밖으로 (Light Dungeon)
 
+<p align="center">
+  <a href="https://htmlpreview.github.io/?https://raw.githubusercontent.com/jaeylo/Interactive-assignment/main/the_last_light_actual_swallow_sprite_sheet_v59.html" target="_blank"><strong>▶ PLAY THE LAST LIGHT</strong></a>
+</p>
+
 어두운 던전에서 손전등과 거울을 이용해 빛의 경로를 만들고, 탈출 장치를 작동시키는 2D 퍼즐 게임 프로토타입입니다.
 
 ## 게임 소개
